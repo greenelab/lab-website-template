@@ -2,6 +2,12 @@
 
 Reference: common-changelog.org
 
+## 1.4.2 - 2026-12-24
+
+### Changed
+
+- Fix workflow bug where site is built with stale citations on push to main.
+
 ## 1.4.1 - 2026-11-07
 
 ### Changed
